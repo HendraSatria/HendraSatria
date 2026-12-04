@@ -1,6 +1,6 @@
 <div align="center">
 
-# M.Hendra.S
+# Muhammad Hendra Satria
 
 ### Computer Science Student | Developer
 
