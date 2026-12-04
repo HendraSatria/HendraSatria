@@ -34,25 +34,6 @@ Teknologi dan tools yang pernah saya gunakan dalam proyek atau proses belajar:
 
 </div>
 
-## Proyek Pilihan
-
-### Sistem Informasi PKL SMKI Assalam
-Sistem berbasis web untuk mendukung pengelolaan kegiatan Praktik Kerja Lapangan, termasuk pencatatan logbook, dokumentasi, dan pemantauan siswa.
-
-**Fokus:** pengembangan web · pengelolaan basis data  
-**Repositori:** saat ini privat dan tidak dapat diakses publik.
-
-### Fuzzy Sugeno
-Aplikasi untuk memperkirakan harga tanah menggunakan metode Fuzzy Sugeno.
-
-**Fokus:** JavaScript · logika fuzzy · pengolahan data  
-**Repositori:** [HendraSatria/Fuzzy_Sugeno](https://github.com/HendraSatria/Fuzzy_Sugeno)
-
-### IoT Water Monitoring
-Proyek pemantauan tinggi muka air dan curah hujan dengan sensor dan perangkat IoT.
-
-**Fokus:** IoT · embedded systems · integrasi sensor  
-**Repositori publik:** belum tersedia.
 
 ## Statistik GitHub
 
