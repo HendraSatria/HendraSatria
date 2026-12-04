@@ -2,14 +2,11 @@
 
 # Muhammad Hendra Satria
 
-### Computer Science Student | Developer
+**Mahasiswa Ilmu Komputer · Pengembang Perangkat Lunak**
 
-Membangun solusi digital, mengeksplorasi teknologi, dan terus berkembang melalui proses belajar.
+Mempelajari teknologi dan membangun proyek sebagai bagian dari proses belajar.
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181A20?style=flat-square&logo=github&logoColor=white)](https://github.com/HendraSatria)
-[![Profile](https://img.shields.io/badge/Profile-Developer-303640?style=flat-square)](https://github.com/HendraSatria)
+[GitHub](https://github.com/HendraSatria) · [Repositori](https://github.com/HendraSatria?tab=repositories)
 
 </div>
 
@@ -17,24 +14,19 @@ Membangun solusi digital, mengeksplorasi teknologi, dan terus berkembang melalui
 
 ## Tentang Saya
 
-Halo! Saya **M.Hendra.S**, mahasiswa Ilmu Komputer yang memiliki ketertarikan pada pengembangan perangkat lunak dan eksplorasi teknologi.
+Halo, saya **M.Hendra.S**, mahasiswa Ilmu Komputer yang tertarik pada pengembangan perangkat lunak dan eksplorasi teknologi. Saya senang memahami cara kerja suatu teknologi, mencoba menerapkannya, dan belajar dari proses pengembangan proyek.
 
-Saya senang mempelajari bagaimana sebuah teknologi bekerja, merancang solusi, serta mengembangkan proyek yang dapat memberikan manfaat.
+Bidang yang sedang saya pelajari:
 
-Saat ini saya tertarik untuk terus mengeksplorasi beberapa bidang berikut:
+- **Web development** — aplikasi dan sistem berbasis web.
+- **IoT dan embedded systems** — integrasi perangkat keras, sensor, dan perangkat lunak.
+- **Software development** — perancangan dan pengembangan aplikasi.
+- **Artificial intelligence dan data science** — pengenalan konsep AI, pengolahan, dan analisis data.
+- **UI/UX design** — dasar perancangan antarmuka dan pengalaman pengguna.
 
-- Web Development — Pengembangan aplikasi dan sistem berbasis web.
-- IoT & Embedded Systems — Integrasi perangkat keras, sensor, dan perangkat lunak.
-- Software Development — Perancangan dan pengembangan aplikasi.
-- Artificial Intelligence — Eksplorasi kecerdasan buatan.
-- Data Science — Pengolahan dan analisis data.
-- UI / UX Design — Perancangan antarmuka dan pengalaman pengguna.
+## Teknologi
 
----
-
-## Tech Stack & Tools
-
-Teknologi yang pernah saya gunakan dalam proyek-proyek di GitHub.
+Teknologi dan tools yang pernah saya gunakan dalam proyek atau proses belajar:
 
 <div align="center">
 
@@ -42,65 +34,46 @@ Teknologi yang pernah saya gunakan dalam proyek-proyek di GitHub.
 
 </div>
 
----
+## Proyek Pilihan
 
-## Featured Projects
+### Sistem Informasi PKL SMKI Assalam
+Sistem berbasis web untuk mendukung pengelolaan kegiatan Praktik Kerja Lapangan, termasuk pencatatan logbook, dokumentasi, dan pemantauan siswa.
 
-Beberapa proyek yang menjadi bagian dari proses belajar dan pengembangan saya.
+**Fokus:** pengembangan web · pengelolaan basis data  
+**Repositori:** saat ini privat dan tidak dapat diakses publik.
 
-### 01. PKL Management System
-Sistem berbasis web untuk membantu pengelolaan kegiatan Praktik Kerja Lapangan, pencatatan logbook, dokumentasi, dan monitoring siswa.
+### Fuzzy Sugeno
+Aplikasi untuk memperkirakan harga tanah menggunakan metode Fuzzy Sugeno.
 
-**Focus:** Web Development · Database Management  
-**Repository:** [Sistem Informasi PKL SMKI Assalam](https://github.com/HendraSatria/Sistem_Informasi_PKL_SMKI_ASSALAM) *(repository saat ini privat; ubah visibilitasnya ke publik agar dapat dilihat pengunjung)*
+**Fokus:** JavaScript · logika fuzzy · pengolahan data  
+**Repositori:** [HendraSatria/Fuzzy_Sugeno](https://github.com/HendraSatria/Fuzzy_Sugeno)
 
-### 02. Fuzzy Sugeno Land Pricing
-Aplikasi estimasi harga tanah menggunakan metode Fuzzy Sugeno sebagai implementasi konsep logika fuzzy.
+### IoT Water Monitoring
+Proyek pemantauan tinggi muka air dan curah hujan dengan sensor dan perangkat IoT.
 
-**Focus:** JavaScript · Fuzzy Logic · Data Processing  
-**Repository:** [Fuzzy_Sugeno](https://github.com/HendraSatria/Fuzzy_Sugeno)
+**Fokus:** IoT · embedded systems · integrasi sensor  
+**Repositori publik:** belum tersedia.
 
-### 03. IoT Water Monitoring
-Pengembangan sistem pemantauan tinggi muka air dan curah hujan menggunakan sensor serta komunikasi perangkat IoT.
-
-**Focus:** IoT · Embedded Systems · Sensor Integration  
-**Repository:** Belum tersedia sebagai repository publik. [Lihat repository saya di GitHub](https://github.com/HendraSatria?tab=repositories).
-
----
-
-## GitHub Statistics
+## Statistik GitHub
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=HendraSatria&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=8B949E&rank_icon=github" alt="Statistik GitHub HendraSatria" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HendraSatria&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E" alt="Bahasa pemrograman di GitHub HendraSatria" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=HendraSatria&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8B949E&fire=8B949E&currStreakLabel=C9D1D9" alt="GitHub streak HendraSatria" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=HendraSatria&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=8B949E" alt="Statistik GitHub HendraSatria" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HendraSatria&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E" alt="Bahasa pemrograman yang digunakan HendraSatria" />
 
 </div>
 
-> Statistik ditampilkan melalui layanan pihak ketiga dan mungkin mengalami gangguan atau keterlambatan.
+<sub>Statistik disediakan oleh layanan pihak ketiga dan mungkin tidak selalu tersedia atau diperbarui secara langsung.</sub>
 
----
+## Saat Ini
 
-## Currently
-
-- Mempelajari dan mengembangkan proyek berbasis teknologi.
-- Mengeksplorasi integrasi software dan hardware.
-- Meningkatkan kemampuan pemrograman dan pemecahan masalah.
-- Membangun portofolio melalui proyek nyata.
-
----
+- Mempelajari dan mengembangkan proyek teknologi.
+- Mengeksplorasi integrasi perangkat lunak dan perangkat keras.
+- Melatih kemampuan pemrograman dan pemecahan masalah.
+- Menyusun portofolio melalui proyek dan pengalaman belajar.
 
 <div align="center">
 
-### "Building quietly. Learning continuously."
-
-<sub>Keep exploring. Keep creating. Keep improving.</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Made%20with-curiosity-252A34?style=flat-square" alt="Made with curiosity" />
+*Terus belajar, mencoba, dan berkembang.*
 
 </div>
