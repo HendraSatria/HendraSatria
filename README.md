@@ -30,7 +30,7 @@ Teknologi dan tools yang pernah saya gunakan dalam proyek atau proses belajar:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,ts,matlab,git,github&theme=dark" alt="HTML, CSS, JavaScript, PHP, Python, Java, TypeScript, MATLAB, Git, dan GitHub" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,ts,matlab,arduino,git,github&theme=dark" alt="HTML, CSS, JavaScript, PHP, Python, Java, TypeScript, MATLAB, Arduino IDE, Git, dan GitHub" />
 
 </div>
 
